@@ -4,7 +4,7 @@ A verified directory of paid [x402](https://www.x402.org) APIs for AI agents, ho
 
 Agents search the catalog for free, or pay **$0.005 USDC on Base or Solana** for a ranked recommendation. The directory tells you which listing currently looks live, honestly priced, and not dominated by a single payer. It does **not** call the recommended API for you — you pay that API yourself with the same x402 flow.
 
-As of 26 November 2026 (America/Toronto), **77,458 x402 APIs are verified, and counting.** Live counts are always on [`GET /health`](https://verifiedx402.com/health) and the [homepage](https://verifiedx402.com). This repository is the public documentation, MCP manifests, and client examples for the hosted service. The service itself runs at `https://verifiedx402.com`.
+As of 1 December 2026 (America/Toronto), **74,162 x402 APIs are verified, and counting.** Live counts are always on [`GET /health`](https://verifiedx402.com/health) and the [homepage](https://verifiedx402.com). This repository is the public documentation, MCP manifests, and client examples for the hosted service. The service itself runs at `https://verifiedx402.com`.
 
 
 ## Skill and npm package
